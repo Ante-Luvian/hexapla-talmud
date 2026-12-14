@@ -1,0 +1,1 @@
+The Babylonian and Jerusalem Talmud data read by Sophia's Hexapla (https://sophia.antepub.org/hexapla/talmud/), kept apart from the site for GitHub Pages' size limit. Built by make_sefaria_layout.py from Sefaria's public export; each text's license is in its reader's foot.
